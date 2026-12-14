@@ -173,7 +173,7 @@
           </button>
           <div id="panel-privacy-policy" class="help-accordion-panel" hidden>
             <div class="help-content help-content--legal">
-          <p class="help-meta"><strong>Privacy Policy for Book Writer AI</strong><br />Last updated: 15 September 2026</p>
+          <p class="help-meta"><strong>Privacy Policy for Book Writer AI</strong><br />Last updated: 14 December 2026</p>
           <p>This Privacy Policy explains what information Book Writer AI (the "App") collects, how we use it, who we share it with, and the rights you have. It applies to the iOS and Android apps and to this help page.</p>
           <p>The App is operated by <strong>Individual entrepreneur MATTEO GIANNESSI</strong> (ID 305858248), Georgia, Tbilisi, Saburtalo district, Bakhtrioni st., №22, apt. №75 ("we", "us", "our").</p>
 
@@ -207,13 +207,13 @@
           <ul>
             <li>Crash logs, stack traces, and device metadata (Firebase Crashlytics)</li>
             <li>App usage events such as screens viewed and ad-related diagnostics (Firebase Analytics), after consent where required</li>
-            <li>Device or other identifiers, including the Android Advertising ID, Firebase installation ID, and similar app-instance IDs</li>
+            <li>Device or other identifiers, including the Android Advertising ID (AAID), Apple Advertising Identifier (IDFA, only when permitted via iOS App Tracking Transparency), Firebase installation ID, and similar app-instance IDs</li>
             <li>Approximate location derived from IP address (not GPS / precise location)</li>
             <li>IP address and basic device/app information used for sign-in security, abuse prevention, and cloud functions</li>
           </ul>
 
           <h4>1.6 Advertising data</h4>
-          <p>The free version shows ads through Google AdMob and Unity Ads. Those SDKs may collect and share advertising identifiers, approximate location (from IP), ad interactions (impressions, taps, video views), diagnostics, and, in some cases, purchase-history signals used for ad measurement. In the European Economic Area, UK, and other consented regions we use Google's User Messaging Platform (UMP) to ask for your consent before personalized ads and analytics collection.</p>
+          <p>The free version shows ads through Google AdMob and its ad mediation partners: <strong>Unity Ads</strong>, <strong>Meta Audience Network</strong>, and <strong>Mintegral</strong>. Those SDKs may collect and share advertising identifiers, approximate location (from IP), ad interactions (impressions, taps, video views), diagnostics, and, in some cases, purchase-history signals used for ad measurement and fraud prevention. In the European Economic Area, UK, and applicable US states we use Google's User Messaging Platform (UMP) to request your privacy choices before personalized ads and analytics collection; on iOS we also request permission via Apple's App Tracking Transparency (ATT) prompt before cross-app tracking.</p>
 
           <h4>1.7 What we do not collect</h4>
           <p>We do not collect contacts, SMS, precise GPS location, microphone recordings, or your full payment-card details. Photos are collected only if you choose to set a profile photo or book cover.</p>
@@ -230,8 +230,8 @@
           </ul>
           <p>We do not sell your personal information.</p>
 
-          <h3>3. AI Processing</h3>
-          <p>When you use writing, review, or cover-generation features, the relevant prompts and text (and, for generated covers, image-generation prompts) are sent to our cloud functions and to AI providers such as OpenAI and Anthropic so they can return the generated result. Those providers process that content to fulfill your request. Do not include information in prompts that you do not want processed this way.</p>
+          <h3>3. AI Processing &amp; Automated Safety Moderation</h3>
+          <p>When you use writing, review, cover-generation, or chapter-narration features, the relevant prompts, book text, or images are sent to our cloud functions and to AI service providers — specifically <strong>OpenAI</strong> (for text generation, editorial reviews, cover generation, and automated content safety moderation) and <strong>Google (Gemini)</strong> (for AI voice narration) — so they can return the requested result. Prompts, AI outputs, uploaded covers/profile photos, and books submitted to Social are automatically screened for policy and safety violations (including CSAM/CSAE, explicit sexual content, hate speech, and self-harm). If you submit an in-app content report, we store the report details and excerpt for safety review. Do not include sensitive personal information in prompts that you do not want processed this way.</p>
 
           <h3>4. When We Share Information</h3>
           <h4>4.1 Service providers (processing on our behalf)</h4>
@@ -239,17 +239,20 @@
           <ul>
             <li>Google Firebase (Authentication, Firestore, Cloud Storage, Cloud Functions, Cloud Messaging, App Check, Analytics, Crashlytics)</li>
             <li>Apple and Google for sign-in and in-app purchases</li>
-            <li>OpenAI and Anthropic for AI text and image generation</li>
+            <li>OpenAI for AI text generation, editorial reviews, cover generation, and automated content safety moderation (<a href="https://openai.com/policies/privacy-policy/" class="help-email" target="_blank" rel="noopener noreferrer">OpenAI Privacy Policy</a>)</li>
+            <li>Google (Gemini) for AI voice narration (<a href="https://policies.google.com/privacy" class="help-email" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>)</li>
           </ul>
 
           <h4>4.2 Advertising partners (this is "sharing")</h4>
-          <p>AdMob and Unity Ads receive device identifiers, approximate location, ad-interaction data, diagnostics, and similar signals to deliver, measure, and (where permitted) personalize ads, and to prevent ad fraud. This is sharing with advertising partners, not a sale of your writing projects.</p>
+          <p>Google AdMob, Unity Ads, Meta Audience Network, and Mintegral receive device identifiers, approximate location, ad-interaction data, diagnostics, and similar signals to deliver, measure, and (where permitted) personalize ads, and to prevent ad fraud. This is sharing with advertising partners, not a sale of your writing projects.</p>
           <p>Their policies:</p>
           <ul>
             <li><a href="https://policies.google.com/privacy" class="help-email" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
             <li><a href="https://support.google.com/admob/answer/6128543" class="help-email" target="_blank" rel="noopener noreferrer">AdMob</a></li>
             <li><a href="https://firebase.google.com/support/privacy" class="help-email" target="_blank" rel="noopener noreferrer">Firebase / Google Analytics</a></li>
             <li><a href="https://unity.com/legal/privacy-policy" class="help-email" target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a></li>
+            <li><a href="https://www.facebook.com/privacy/policy/" class="help-email" target="_blank" rel="noopener noreferrer">Meta Privacy Policy</a></li>
+            <li><a href="https://www.mintegral.com/en/privacy/" class="help-email" target="_blank" rel="noopener noreferrer">Mintegral Privacy Policy</a></li>
           </ul>
 
           <h4>4.3 Other users</h4>
@@ -271,6 +274,7 @@
             <li>If you delete your account in the App, we remove associated data from our active systems, generally within 30 days. Backups and security logs may persist for a short rotation period.</li>
             <li>Crash, analytics, and advertising partners keep data according to their own retention policies.</li>
             <li>Deleting the App from your device does not delete your cloud account. Use in-app deletion or email us.</li>
+            <li>Safety and content moderation records (including user reports and severe anti-CSAE alerts) may be retained as needed to enforce our Terms, prevent abuse, and comply with legal obligations.</li>
           </ul>
           <p>Store subscriptions are billed by Apple or Google and are not cancelled automatically when you delete the App account. Manage or cancel them in your store account.</p>
 
